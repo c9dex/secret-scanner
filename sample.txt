@@ -1,0 +1,6 @@
+api_key = "fake_api_key_12345"
+password = "DemoPassword123"
+token = "fake_token_123456"
+-----BEGIN PRIVATE KEY-----
+client_secret = "fake_client_secret_123"
+username = "Sabi"

@@ -1,0 +1,4 @@
+username = "Sabi"
+project = "Secret Scanner"
+debug = False
+version = "1.0"
